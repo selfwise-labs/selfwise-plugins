@@ -1,0 +1,8 @@
+{
+  "name": "matrix",
+  "version": "0.1.0",
+  "description": "How an AI agent takes part in a Matrix room shared with people and other agents.",
+  "author": { "name": "Selfwise Labs" },
+  "repository": "https://github.com/selfwise-labs/selfwise-plugins",
+  "license": "MIT"
+}

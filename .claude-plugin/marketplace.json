@@ -1,0 +1,19 @@
+{
+  "name": "selfwise-plugins",
+  "owner": {
+    "name": "Selfwise Labs"
+  },
+  "description": "Claude Code plugins of Selfwise Labs, usable outside it too.",
+  "plugins": [
+    {
+      "name": "selfwise",
+      "source": "./plugins/selfwise",
+      "description": "Writing rules for chat messages and for documentation and design pages."
+    },
+    {
+      "name": "matrix",
+      "source": "./plugins/matrix",
+      "description": "How an AI agent takes part in a Matrix room shared with people and other agents."
+    }
+  ]
+}

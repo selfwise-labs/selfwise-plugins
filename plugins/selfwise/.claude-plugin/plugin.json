@@ -1,0 +1,8 @@
+{
+  "name": "selfwise",
+  "version": "0.1.0",
+  "description": "Writing rules for chat messages and for documentation and design pages.",
+  "author": { "name": "Selfwise Labs" },
+  "repository": "https://github.com/selfwise-labs/selfwise-plugins",
+  "license": "MIT"
+}
